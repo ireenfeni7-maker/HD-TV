@@ -4,4 +4,4 @@
 #EXT-X-TARGETDURATION:1
 #EXT-X-DISCONTINUITY-SEQUENCE:2
 #EXTINF:1,
-http://tv.cloudcdn.me:80/live.ts?channelId=290&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=289&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
